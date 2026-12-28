@@ -57,9 +57,12 @@ which letters to pursue, not observations of a spouse knowingly accepting a mone
 | Simulation weights | Its coefficient bootstrap omits the weights used for the main tables. |
 | Simulation construction | The male preference calculation miscoded same residence for 1,678,947 candidate pairs; the quality index drops education terms through an operator-precedence error. An independent review also confirms caste-rank and missing-attribute feature errors. 250 paired full-market draws quantify the joint preference-feature repairs, alongside ten earlier selected allocations. The corrections leave substantial predicted endogamy. [Simulation audit](ms/simulation-audit.md). |
 
-## Income comparisons in the matching model Under missing at random, the corrected,
-weighted point-estimate model implies about **₹103 per month (0.4%)**
-foregone among women initially assigned a same-caste husband. This is much smaller than the shortlisting trade-off,
+## Income comparisons in the matching model
+
+Assuming incomes are missing at random, the corrected, weighted point-estimate model implies about
+**₹103 per month (0.4%)**
+foregone among the 6,992 women matched in both simulations who initially had a
+same-caste husband. This is much smaller than the shortlisting trade-off,
 consistent with strong preferences but small average income concessions in the model. The analysis uses 500 income
 imputations of income in rupees, with log-income prediction as a sensitivity check. It does not identify actual household profit, and its imputation
 ranges do not include preference or matching-model uncertainty. [Income-sacrifice analysis](ms/simulation-costs.md).
